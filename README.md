@@ -8,6 +8,8 @@
 
 Portfolio personnel développé en **PHP natif** selon une architecture **MVC (Modèle-Vue-Contrôleur)** personnalisée, sans framework externe, accompagné d'une base de données **SQLite** et d'un environnement conteneurisé via **Docker**.
 
+> Cette version du portfolio est une refonte de mon portfolio actuel : [https://titouanmoquet.fr](https://titouanmoquet.fr)
+
 ### Stack Technique
 
 - **Backend :** PHP 8.3 (Architecture MVC sur mesure)
@@ -90,6 +92,8 @@ Ce projet est sous licence <...>. Voir le fichier LICENSE pour plus de détails.
 ## English Version
 
 Personal portfolio built with vanilla PHP using a custom MVC (Model-View-Controller) architecture, zero external frameworks, an SQLite database, and a containerized Docker environment.
+
+> This version of the portfolio is an overhaul of my current portfolio [https://titouanmoquet.fr](https://titouanmoquet.fr)
 
 ### Tech Stack
 
