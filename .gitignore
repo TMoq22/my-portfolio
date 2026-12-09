@@ -1,0 +1,12 @@
+# ENV file
+.env
+
+# Database
+*.sqlite
+*.sqlite3
+
+# Vscode
+.vscode
+
+# Apple
+.DS_Store
