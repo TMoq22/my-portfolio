@@ -5,7 +5,7 @@ services:
     ports:
       - "${APP_PORT:-8080}:80"
     volumes:
-      - ./app:/var/www/html
+      - ./app:/var/www/html:Z
     env_file:
       - .env
-    restart: no 
+    restart: "no" 
