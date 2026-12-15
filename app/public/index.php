@@ -4,4 +4,14 @@ require __DIR__ . '/../bootstrap.php';
 
 $router = new Router();
 
+// Pages statiques
+$router->get('/', fn() => (new PageController($pdo))->home());
+$router->get('/a-propos', fn() => (new PageController($pdo))->about());
+$router->get('/mentions-legales', fn() => (new PageController($pdo))->legal());
+
+// Tes autres routes (ex: Projets)
+$router->get('/projets', fn() => (new ProjectController($pdo))->index());
+
 $router->dispatch($_SERVER['REQUEST_METHOD'], $_SERVER['REQUEST_URI']);
+
+//$router->dispatch($_SERVER['REQUEST_METHOD'], $_SERVER['REQUEST_URI']);
