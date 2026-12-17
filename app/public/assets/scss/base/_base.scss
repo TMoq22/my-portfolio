@@ -1,14 +1,51 @@
-$bg-color: var(--white);
-$text-color: var(--dark);
+// base/_base.scss
+@use "sass:color";
+
+@use '../abstracts/_variables' as *;
 
 * {
     padding: 0;
     margin: 0;
 }
 
+@font-face {
+    font-family: "Open Runde";
+    src: url("/assets/fonts/OpenRunde-Regular.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Open Runde";
+    src: url("/assets/fonts/OpenRunde-Medium.woff2") format("woff2");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Open Runde";
+    src: url("/assets/fonts/OpenRunde-Semibold.woff2") format("woff2");
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Open Runde";
+    src: url("/assets/fonts/OpenRunde-Bold.woff2") format("woff2");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+
 body {
-    background-color: $bg-color;
-    color: $text-color;
+    background-color: color.adjust($bgColor, $lightness: -5%);
+    ;
+    color: $textColor;
+    font-family: 'Open Runde', system-ui, -apple-system, Roboto, 'Open Sans', sans-serif;
 }
 
 // Breadcrumb trail 

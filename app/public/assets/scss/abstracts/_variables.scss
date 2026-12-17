@@ -19,15 +19,13 @@ $breakpoints: (
 );
 
 $themes: (
-    light: (
-        //bg-image: url('/assets/images/bg_white.png'),
+    light: ( //bg-image: url('/assets/images/bg_white.png'),
         bg-color: #f8f8f8,
         border-color: #e3e3e3,
         fg-col1: #212121,
         fg-col2: #d22433,
     ),
-    dark: (
-        //bg-image: url('/assets/images/bg_dark.png'),
+    dark: ( //bg-image: url('/assets/images/bg_dark.png'),
         bg-color: #1c1a26,
         border-color: #ffffff4d,
         fg-col1: #e3e3e3,
@@ -87,3 +85,11 @@ $themes: (
     --fg-col1: #e3e3e3;
     --fg-col2: #d22433;
 }
+
+
+$bgColor: #f8f8f8;
+$textColor: #212121;
+$linkColor:#d22433;
+$m-20: 20px;
+$navHeight: 80px;
+$bodyHeight: calc(100dvh - $navHeight);

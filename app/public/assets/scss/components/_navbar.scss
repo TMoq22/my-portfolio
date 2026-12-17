@@ -1,8 +1,96 @@
 // components/_navbar.scss
 
-@use '../abstracts/mixins' as *;
+@use '../abstracts/_variables' as *;
+@use '../abstracts/_mixins' as *;
 
-header{
-    height: 80px;
+header {
+    height: $navHeight;
 }
 
+.navbar {
+    position: fixed;
+    height: $navHeight;
+
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+
+    background: $bgColor;
+    color: $textColor;
+
+
+    li,
+    .logo {
+        margin: $m-20;
+        font-size: 1.2em;
+
+    }
+
+    .logo {
+        margin-left: 30px;
+        //font-weight: bold;
+    }
+
+    .burger-menu {
+        display: none;
+        border: 2px solid $bgColor;
+        border-radius: 6px;
+        padding: 8px;
+        margin: $m-20;
+        margin-right: 30px;
+        background-color: $bgColor;
+        color: $textColor;
+        cursor: pointer;
+        transition: border-color 0.2s ease, color 0.2s ease;
+
+        &:hover,
+        &:focus-visible {
+            border-color: $textColor;
+        }
+    }
+
+    .nav-links {
+        display: flex;
+        list-style: none;
+        //gap: $m-20;
+        background-color: $bgColor;
+    }
+
+    @include respond-to('tablet') {
+        .burger-menu {
+            display: block;
+        }
+
+        .nav-links {
+            opacity: 0;
+            flex-direction: column;
+            align-items: center;
+            position: absolute;
+            top: 100%;
+            left: auto;
+            right: 0;
+            width: 100%;
+            height: $bodyHeight;
+            padding: $m-20 0;
+            box-sizing: border-box;
+            overflow-y: auto;
+            z-index: 99;
+            visibility: hidden;
+            transform: translateX(100%);
+            pointer-events: none;
+            transition: transform 0.3s ease, opacity 0.3s ease, visibility 0s linear 0.3s;
+
+        }
+    }
+
+    &.active {
+        .nav-links {
+            opacity: 1;
+            visibility: visible;
+            transform: translateX(0);
+            pointer-events: auto;
+            transition: transform 0.3s ease, opacity 0.3s ease, visibility 0s;
+        }
+    }
+}
