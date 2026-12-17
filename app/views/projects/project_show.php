@@ -1,21 +1,39 @@
 <main class="project-details">
+    <nav aria-label="Breadcrumb" class="breadcrumb">
+        <ol>
+            <li>
+                <a href="/" class="link">Accueil</a>
+            </li>
+            <li>
+                <a href="/projets" class="link">Projets</a>
+            </li>
+            <li>
+                <a href="<?php echo htmlspecialchars($_SERVER['REQUEST_URI']); ?>" aria-current="page"
+                    class="link">Projets</a>
+            </li>
+        </ol>
+    </nav>
     <article class="project-detail">
-        <span class="badge" style="background-color: <?php htmlspecialchars($project->typeColor) ?>">
-            <?php htmlspecialchars($project->type) ?>
-        </span>
+        <?php if ($project): ?>
+            <span class="badge" style="background-color: <?php echo htmlspecialchars($project->typeColor); ?>">
+                    <?php echo htmlspecialchars($project->type); ?>
+            </span>
 
-        <h1><?php htmlspecialchars($project->title) ?></h1>
+            <h1><?php echo htmlspecialchars($project->title); ?></h1>
 
-        <div class="project-description">
-            <?php $project->getDescriptionHtml() ?>
-        </div>
+            <div class="project-description">
+                    <?php $project->getDescriptionHtml(); ?>
+            </div>
 
-        <div class="project-links">
-            <?php foreach ($project->getMainLinks() as $link): ?>
-                <a href="<?php htmlspecialchars($link['url']) ?>" <?php !empty($link['open_blank']) ? 'target="_blank" rel="noopener noreferrer"' : '' ?>>
-                    <?php htmlspecialchars($link['label']) ?>
-                </a>
-            <?php endforeach; ?>
-        </div>
+            <div class="project-links">
+                    <?php foreach ($project->getMainLinks() as $link): ?>
+                    <a href="<?php echo htmlspecialchars($link['url']) ?>" <?php !empty($link['open_blank']) ? 'target="_blank" rel="noopener noreferrer"' : '' ?>>
+                            <?php echo htmlspecialchars($link['label']); ?>
+                    </a>
+                    <?php endforeach; ?>
+            </div>
+        <?php else: ?>
+            <p>Le projet n'est pas disponible</p>
+        <?php endif; ?>
     </article>
 </main>
