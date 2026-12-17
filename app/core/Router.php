@@ -33,7 +33,8 @@ class Router
         }
 
         http_response_code(404);
-        require __DIR__ . '/../views/errors/404.php';
+        //require __DIR__ . '/../views/errors/404.php';
+        render('errors','404', ['title'=> 'Page introuvable']);
     }
 
     private function match(string $routePath, string $path): ?array

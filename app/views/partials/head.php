@@ -5,7 +5,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <title>Titouan Moquet | Étudiant & Développeur Full-Stack Junior (Bretagne)</title>
+    <title><?php echo htmlspecialchars($title);?></title>
 
     <meta name="description"
         content="Portfolio de Titouan Moquet, étudiant et développeur full-stack junior web & applications en Bretagne. Découvrez mes projets et mes compétences.">
@@ -24,7 +24,7 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon/favicon-16x16.png">
     <link rel="manifest" href="/assets/favicon/site.webmanifest">
-    <link rel="stylesheet" href="/assets/css/style.css?v=2.2">
+    <link rel="stylesheet" href="/assets/scss/main.css?v=2.2">
 </head>
 
 <body>

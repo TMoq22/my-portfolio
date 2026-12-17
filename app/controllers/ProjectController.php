@@ -7,9 +7,15 @@ class ProjectController
     {
     }
 
-    public function index():void 
+    public function index(): void
     {
         $projects = (new ProjectRepository($this->pdo))->findAll();
-        render('projects','project_list', ['projects' => $projects]);
+        render('projects', 'project_list', ['title' => 'Projets', 'projects' => $projects]);
+    }
+
+    public function details(string $slug): void
+    {
+        $project = (new ProjectRepository($this->pdo))->findBySlug($slug);
+        render('projects', 'project_show', ['title' => "Projets", 'project' => $project]);
     }
 }
