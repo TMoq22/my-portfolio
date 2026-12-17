@@ -11,6 +11,7 @@ $router->get('/mentions-legales', fn() => (new PageController($pdo))->legal());
 
 // Tes autres routes (ex: Projets)
 $router->get('/projets', fn() => (new ProjectController($pdo))->index());
+$router->get('/projets/{id}', fn($id) => (new ProjectController($pdo))->details($id));
 
 $router->dispatch($_SERVER['REQUEST_METHOD'], $_SERVER['REQUEST_URI']);
 
