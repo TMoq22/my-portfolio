@@ -1,0 +1,68 @@
+// utilities/_utilities.scss
+
+@use "sass:map";
+@use '../abstracts/variables' as *;
+
+// Génération automatique des paddings, gap et marges
+
+/* marges, gap, padding */
+
+@each $val in $spacings {
+    .gap-#{$val} {
+        gap: #{$val}px;
+    }
+
+    .p-#{$val} {
+        padding: #{$val}px;
+    }
+
+    .mt-#{$val} {
+        margin-top: #{$val}px;
+    }
+
+    .mb-#{$val} {
+        margin-bottom: #{$val}px;
+    }
+}
+
+/* display */
+.d-flex {
+    display: flex;
+}
+
+.d-none {
+    display: none !important;
+}
+
+/* alignements */
+.justify-center {
+    justify-content: center;
+}
+
+.justify-between {
+    justify-content: space-between;
+}
+
+.items-center {
+    align-items: center;
+}
+
+.items-start {
+    align-items: flex-start;
+}
+
+.items-end {
+    align-items: flex-end;
+}
+
+/* Position */
+
+.relative {
+    position: relative;
+}
+
+/* overflow */
+
+.no-scroll {
+    overflow: hidden;
+}

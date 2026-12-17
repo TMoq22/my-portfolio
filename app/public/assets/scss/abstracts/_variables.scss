@@ -1,0 +1,89 @@
+// abstracts/_variables.scss
+
+$spacings: (
+    5,
+    10,
+    15,
+    20,
+    30,
+    50,
+    80,
+    100
+);
+
+$breakpoints: (
+    "mobile-vs":370px,
+    "mobile": 550px,
+    "tablet": 960px,
+    "desktop": 1250px
+);
+
+$themes: (
+    light: (
+        //bg-image: url('/assets/images/bg_white.png'),
+        bg-color: #f8f8f8,
+        border-color: #e3e3e3,
+        fg-col1: #212121,
+        fg-col2: #d22433,
+    ),
+    dark: (
+        //bg-image: url('/assets/images/bg_dark.png'),
+        bg-color: #1c1a26,
+        border-color: #ffffff4d,
+        fg-col1: #e3e3e3,
+        fg-col2: #d22433,
+    ),
+);
+
+/* Variables */
+
+:root {
+    --green: #1D8349;
+    --dark-green: #155A32;
+    --light-green: #96C324;
+    --yellow: #D2A100;
+    --red: #C74444;
+    --white: #FEFEFE;
+    --gray: #D6D6D6;
+    --dark-gray: #6F6F6F;
+    --dark: #000000;
+
+    --font-flex: 'Google Sans Flex', system-ui, -apple-system, sans-serif;
+    --font-georgia: 'Georgia Italic', system-ui, -apple-system, sans-serif;
+    --font-code: 'Google Sans Code', system-ui, -apple-system, sans-serif;
+
+    --shadow: 0px 1px 11px 2px rgba(0, 0, 0, 0.1);
+    --shadow-hover: 0px 1px 15px 2px rgba(0, 0, 0, 0.2);
+
+    --transition-ease: all 0.3s ease;
+
+    --font-main: "Quicksand", sans-serif;
+    //--font-: "Press Start 2P", sans-serif;
+    --font-: "Kode Mono", sans-serif;
+    --font-size: 1.1em;
+    --transition-delay: all 0.2s ease;
+    --border-rad-1: 5px;
+    --border-rad-2: 4px;
+}
+
+/* dark mode toogle */
+
+[data-theme="light"] {
+    --bg-image: url(/assets/images/bg_white.png);
+    --bg-color: #f8f8f8;
+
+    --border-color: #e3e3e3;
+
+    --fg-col1: #212121;
+    --fg-col2: #d22433;
+}
+
+[data-theme="dark"] {
+    --bg-image: url(/assets/images/bg_dark.png);
+    --bg-color: #1c1a26;
+
+    --border-color: #ffffff4d;
+
+    --fg-col1: #e3e3e3;
+    --fg-col2: #d22433;
+}

@@ -1,0 +1,43 @@
+$bg-color: var(--white);
+$text-color: var(--dark);
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: $bg-color;
+    color: $text-color;
+}
+
+// Breadcrumb trail 
+
+.breadcrumb {
+    display: block;
+    margin: 20px 30px;
+
+    ol {
+        list-style: none;
+        display: flex;
+        flex-wrap: wrap;
+        padding: 0;
+        margin: 0;
+    }
+
+    li+li::before {
+        content: "/";
+        margin: 0 0.5rem;
+        color: #666;
+    }
+
+    a {
+        text-decoration: underline;
+        color: var(--fg-col2);
+        font-weight: normal;
+    }
+
+    & [aria-current="page"] {
+        font-weight: bold;
+    }
+}

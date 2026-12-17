@@ -13,3 +13,8 @@
 
 # Autre
 app/database/seed.sql
+misc/*
+
+
+app/public/assets/scss/main.css
+app/public/assets/scss/main.css.map
