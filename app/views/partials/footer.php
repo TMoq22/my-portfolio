@@ -1,7 +1,7 @@
 <footer>
     <div class="footer-main">
         <div class="footer-column">
-            <h3>Titouan Moquet</h3>
+            <p>Titouan Moquet</p>
             <span class="ghost-txt">Développeur full-stack junior passionné par la création d'applications web et
                 logicielles.</span>
             <div class="footer-socials">
@@ -37,10 +37,11 @@
         </div>
     </div>
 
-    <div class="footer-bottom">
-        <span>© 2026 Titouan Moquet - Tous droits réservés</span>
+    <div class="footer-bottom d-flex justify-between">
+        <span>&copy; 2026 Titouan Moquet - Tous droits réservés</span>
         <span>Fait avec &#x2764;&#xFE0F; en Bretagne - <a href="changelog" class="link version">V2.2</a></span>
     </div>
 </footer>
 
+<script src="/assets/js/libs/lenis.min.js"></script> 
 <script src="/assets/js/app.js"></script>

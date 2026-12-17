@@ -10,6 +10,7 @@ header {
 .navbar {
     position: fixed;
     height: $navHeight;
+    z-index: 99;
 
     display: flex;
     justify-content: space-between;
@@ -29,30 +30,31 @@ header {
 
     .logo {
         margin-left: 30px;
-        //font-weight: bold;
     }
 
     .burger-menu {
         display: none;
+        height: 44px;
         border: 2px solid $bgColor;
-        border-radius: 6px;
+        border-radius: $roundRadius;
         padding: 8px;
         margin: $m-20;
         margin-right: 30px;
         background-color: $bgColor;
-        color: $textColor;
+        color: $linkColor;
         cursor: pointer;
         transition: border-color 0.2s ease, color 0.2s ease;
 
         &:hover,
         &:focus-visible {
-            border-color: $textColor;
+            border-color: $linkColor;
         }
     }
 
     .nav-links {
         display: flex;
         list-style: none;
+        margin-right: 30px;
         //gap: $m-20;
         background-color: $bgColor;
     }
@@ -72,10 +74,10 @@ header {
             right: 0;
             width: 100%;
             height: $bodyHeight;
+            margin-right: 0;
             padding: $m-20 0;
             box-sizing: border-box;
             overflow-y: auto;
-            z-index: 99;
             visibility: hidden;
             transform: translateX(100%);
             pointer-events: none;
@@ -91,6 +93,7 @@ header {
             transform: translateX(0);
             pointer-events: auto;
             transition: transform 0.3s ease, opacity 0.3s ease, visibility 0s;
+            border-top: 1px solid $linkColor;
         }
     }
 }

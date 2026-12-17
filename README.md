@@ -87,6 +87,8 @@ docker compose exec web php database/init.php
 
 Ce projet est sous licence <...>. Voir le fichier LICENSE pour plus de détails.
 
+La librairie javascript [Lenis](https://github.com/darkroomengineering/lenis) est fourni avec la licence MIT consulez la Licence présent sur le [Github](https://github.com/darkroomengineering/lenis/blob/88a1932a751e7e337e2c60e8abc1017afce86197/LICENSE) pour plus de détail.
+
 ---
 
 ## English Version
@@ -171,3 +173,5 @@ docker compose exec web php database/init.php
 ### License
 
 This project is licensed under the <...> License. See the LICENSE file for details.
+
+The [Lenis](https://github.com/darkroomengineering/lenis) JavaScript library is provided under the MIT License; please consult the license available on [Github](https://github.com/darkroomengineering/lenis/blob/88a1932a751e7e337e2c60e8abc1017afce86197/LICENSE) for further details.

@@ -5,16 +5,19 @@
 
 footer {
     background: $bgColor;
-    border-top: 1px solid $textColor;
-    padding: 2.5em 0 1.5em 0;
-    margin-top: 4rem;
+    display: flex;
+    flex-direction: column;
+    min-height: 320px;
+    justify-content: center;
+    align-items: center;
+    //border-top: 1px solid $linkColor;
 
 }
 
 .footer {
     &-main {
-        max-width: 70%;
-        margin: 0 auto 2.5em auto;
+        min-width: 70%;
+        margin: 30px auto 30px auto;
         display: grid;
         grid-template-columns: 2fr 1fr;
         gap: 40px;
@@ -28,9 +31,9 @@ footer {
     }
 
     &-column {
-        h3 {
+        p {
             color: $textColor;
-            margin-bottom: 1rem;
+            margin-bottom: 30px;
         }
 
         h4 {
@@ -82,13 +85,15 @@ footer {
     &-bottom {
         border-top: 1px solid var(--border-color);
         color: var(--fg-col2);
-        padding-top: 1.5em;
-        display: flex;
-        justify-content: space-between;
+        margin: 30px auto 30px auto;
+        padding-top: 20px;
+        //display: flex;
+        //justify-content: space-between;
         align-items: center;
-        max-width: 70%;
-        margin: 0 auto;
+        min-width: 70%;
+        //margin: 0 auto;
         font-size: 0.8em;
+
 
         @media screen and (max-width: 850px) {
             flex-direction: column;

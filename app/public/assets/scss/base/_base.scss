@@ -43,9 +43,12 @@
 
 body {
     background-color: color.adjust($bgColor, $lightness: -5%);
-    ;
     color: $textColor;
     font-family: 'Open Runde', system-ui, -apple-system, Roboto, 'Open Sans', sans-serif;
+}
+
+main{
+    min-height: calc($bodyHeight - 200px);
 }
 
 // Breadcrumb trail 
