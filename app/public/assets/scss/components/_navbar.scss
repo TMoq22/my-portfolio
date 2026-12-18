@@ -18,7 +18,9 @@ header {
     align-items: center;
 
     background: $bgColor;
-    color: $textColor;
+    color: $mutedColor;
+
+    
 
 
     li,
@@ -32,6 +34,10 @@ header {
         margin-left: 30px;
     }
 
+    .link:hover{
+        color: $linkColor;
+    }
+
     .burger-menu {
         display: none;
         height: 44px;
@@ -41,13 +47,14 @@ header {
         margin: $m-20;
         margin-right: 30px;
         background-color: $bgColor;
-        color: $linkColor;
+        color: $mutedColor;
         cursor: pointer;
         transition: border-color 0.2s ease, color 0.2s ease;
 
         &:hover,
         &:focus-visible {
             border-color: $linkColor;
+            color: $linkColor;
         }
     }
 
