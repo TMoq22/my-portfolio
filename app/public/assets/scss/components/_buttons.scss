@@ -5,11 +5,12 @@
 
 .link {
     /* inspiré de : https://css-tricks.com/css-link-hover-effects/ */
-    display: inline-block;
+    display: inline-flex;
     width: fit-content;
     color: $linkColor;
     position: relative;
     text-decoration: none;
+    align-items: center;
 
     &:before {
         content: '';

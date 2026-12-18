@@ -88,8 +88,13 @@ $themes: (
 
 
 $bgColor: #f8f8f8;
-$textColor: #212121;
+$textColor: #000000;
 $linkColor:#d22433;
+$mutedColor: rgba($textColor, 0.58);
+$borderColor: rgba($textColor, 0.09);
+$watermarkColor: #e6e6e6;
+
+
 $m-20: 20px;
 $navHeight: 80px;
 $bodyHeight: calc(100dvh - $navHeight);
