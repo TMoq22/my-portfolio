@@ -5,11 +5,13 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <title><?php echo htmlspecialchars($title);?></title>
+    <title><?php echo htmlspecialchars($title); ?></title>
 
     <meta name="description"
         content="Portfolio de Titouan Moquet, étudiant et développeur full-stack junior web & applications en Bretagne. Découvrez mes projets et mes compétences.">
     <meta name="robots" content="index, follow">
+    <meta name="keyword"
+        content="Titouan Moquet, Moquet, moquet, titouan, titouan site, sebmqt, Sebmqt,creation site, site Guingamp, titouan dev, titouan développeur, site web lannion, lannion, site web bretagne">
 
     <meta property="og:title" content="Titouan Moquet | Développeur Full-Stack Junior">
     <meta property="og:type" content="website">

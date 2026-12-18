@@ -40,7 +40,7 @@
         <h3>Ma formation</h3>
 
         <div class="formation-container">
-            <div class="formation-card">
+            <div class="card formation-card">
                 <div class="formation-header">
                     <h4>BUT Informatique</h4>
                     <span class="date">2025 - 2028</span>
@@ -51,7 +51,7 @@
                     algorithmique, gestion de bases de données, méthode agile et travail en équipe.
                 </p>
             </div>
-            <div class="formation-card">
+            <div class="card formation-card">
                 <div class="formation-header">
                     <h4>Baccalauréat Général</h4>
                     <span class="date">2023 - 2025</span>
@@ -101,8 +101,7 @@
         <p>L'opportunité s'est concrétisée lors de la création de ce site. J'ai pu récupérer un ancien mini PC, un
             <strong>Lenovo ThinkCentre M720q</strong> équipé d'un processeur <em>Intel Core i3-9100T</em> et de
             <em>8 Go de RAM</em>. Pour optimiser les performances au maximum, j'y ai installé <strong>Debian 13
-                (Headless)</strong>, sans interface graphique. Résultat : une empreinte minimale avec <strong>moins
-                de 2 Go de RAM consommés</strong>, tous services confondus !
+                (Headless)</strong>, sans interface graphique.
         </p>
 
         <p>Afin d'assurer une gestion fluide et faciliter d'éventuelles migrations, l'ensemble de l'écosystème
@@ -149,57 +148,6 @@
         </ul>
     </section>
 
-    <section class="recommendations">
-        <h2>Recommandations</h2>
-        <p>Une petite sélection de jeux que j'aime beaucoup :</p>
-
-        <div class="games-grid">
-            <article class="game-card">
-                <figure class="game-cover">
-                    <a href="https://emberlab.com/bridge/" target="_blank" rel="noopener noreferrer">
-                        <img src="assets/images/kena-bridge-of-spirit.webp"
-                            alt="Image de couverture de Kena : Bridge Of Spirits">
-                    </a>
-                </figure>
-                <div class="game-info">
-                    <h3>Kena : Bridge of Spirits</h3>
-                    <p class="game-studio">Développé par <a href="https://emberlab.com/" target="_blank"
-                            rel="noopener noreferrer">Ember Lab</a></p>
-                    <p class="game-review">Jeu excellent. On y retrouve de magnifiques paysages, des graphismes
-                        soignés et une histoire très bien écrite.</p>
-                </div>
-            </article>
-
-            <article class="game-card">
-                <figure class="game-cover">
-                    <a href="https://www.annapurna.com/interactive/stray" target="_blank" rel="noopener noreferrer">
-                        <img src="assets/images/stray.webp" alt="Image de couverture de Stray">
-                    </a>
-                </figure>
-                <div class="game-info">
-                    <h3>Stray</h3>
-                    <p class="game-studio">Développé par BlueTwelve Studio</p>
-                    <p class="game-review">Jeu original et poétique. L'environnement cyberpunk est immersif et les
-                        graphismes sont splendides.</p>
-                </div>
-            </article>
-
-            <article class="game-card">
-                <figure class="game-cover">
-                    <a href="https://www.hogwartslegacy.com/fr-fr" target="_blank" rel="noopener noreferrer">
-                        <img src="assets/images/hogwarts-legacy.webp" alt="Image de couverture de Hogwarts Legacy">
-                    </a>
-                </figure>
-                <div class="game-info">
-                    <h3>Hogwarts Legacy</h3>
-                    <p class="game-studio">Développé par <a href="https://www.avalanchesoftware.com/fr/" target="_blank"
-                            rel="noopener noreferrer">Avalanche Software</a></p>
-                    <p class="game-review">Très bon jeu dans l'univers d'Harry Potter. La direction artistique et
-                        l'histoire sont très réussies.</p>
-                </div>
-            </article>
-        </div>
-    </section>
     <section class="credits">
         <h2>Crédits</h2>
         <p>Les différentes choses que j'ai utilisés pour la création de ce site :</p>
