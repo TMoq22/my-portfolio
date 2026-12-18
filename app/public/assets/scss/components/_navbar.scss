@@ -20,7 +20,9 @@ header {
     background: $bgColor;
     color: $mutedColor;
 
-    
+    ul {
+        margin-block: 0;
+    }
 
 
     li,
@@ -34,7 +36,7 @@ header {
         margin-left: 30px;
     }
 
-    .link:hover{
+    .link:hover {
         color: $linkColor;
     }
 
