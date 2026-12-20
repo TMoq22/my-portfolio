@@ -50,9 +50,7 @@ $themes: (
     --transition-ease: all 0.3s ease;
 
     // Typo
-
-    --font-main:'Open Runde', system-ui, -apple-system, Roboto, 'Open Sans', sans-serif;
-
+    --font-main:'Open Runde', system-ui, -apple-system, Roboto, 'Open Sans', sans-serif; 
 }
 
 
@@ -84,3 +82,6 @@ $linkColor: var(--accent-color);
 $mutedColor: var(--muted-color);
 $borderColor: var(--border-color);
 $watermarkColor: var(--watermark-color);
+
+$borderMain: 1px solid var(--border-color);
+$borderLarger: 2px solid var(--border-color);

@@ -42,7 +42,7 @@
 
 
 body {
-    background-color: $bgColorDark;
+    background-color: $bgColor;
     color: $textColor;
     font-family: var(--font-main);
     padding: 0;
@@ -96,18 +96,10 @@ main {
 
 .section,
 section {
-    --radius: 1rem;
-    --padding: clamp(1rem, 2vw, 1.5rem);
-
     margin: $space-xl;
     background-color: var(--bg-color);
-    padding: var(--padding);
-    border-radius: var(--radius);
-
-    article,
-    .card {
-        border-radius: max(0.5rem, calc(var(--radius) - var(--padding)));
-    }
+    padding: clamp(1rem, 2vw, 1.5rem);
+    border: $borderLarger;
 }
 
 

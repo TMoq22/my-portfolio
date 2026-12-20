@@ -13,21 +13,21 @@
 .formation-card {
     display: flex;
     flex-direction: column;
-    padding: 15px;
-    border: var(--fg-col2) 1px solid;
+    padding: $space-sm;
+    border: $borderMain;
 }
 
 .formation-container {
     display: flex;
-    margin-top: 1.5rem;
+    margin-top: $space-md;
     flex-direction: column;
-    gap: 20px;
+    gap: $space-md;
 }
 
 .stamps-container {
     display: flex;
     flex-wrap: wrap;
-    gap: 5px;
+    gap: $space-xs;
 
     .stamp {
         display: block;
