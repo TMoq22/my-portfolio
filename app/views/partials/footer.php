@@ -29,7 +29,7 @@ $currentYear = date('Y');
             <p class="ghost-txt">
                 Développeur full-stack junior passionné par la création d'applications web et logicielles.
             </p>
-            <a href="a-propos" class="footer-btn">Me découvrir</a>
+            <a href="a-propos" class="btn footer-btn">Me découvrir</a>
         </div>
     </div>
 
