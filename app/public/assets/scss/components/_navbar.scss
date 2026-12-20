@@ -19,6 +19,7 @@ header {
 
     background: $bgColor;
     color: $mutedColor;
+    border-bottom: 1px solid $borderColor;
 
     ul {
         margin-block: 0;
@@ -28,7 +29,7 @@ header {
     li,
     .logo {
         margin: $m-20;
-        font-size: 1.2em;
+        font-size: 1.1em;
 
     }
 

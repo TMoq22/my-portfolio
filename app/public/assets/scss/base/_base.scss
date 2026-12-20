@@ -42,9 +42,9 @@
 
 
 body {
-    background-color: color.adjust($bgColor, $lightness: -5%);
+    background-color: $bgColorDark;
     color: $textColor;
-    font-family: 'Open Runde', system-ui, -apple-system, Roboto, 'Open Sans', sans-serif;
+    font-family: var(--font-main);
     padding: 0;
     margin: 0;
 }

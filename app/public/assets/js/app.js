@@ -25,6 +25,7 @@ const lenis = new Lenis({
     smoothTouch: false, 
     touchMultiplier: 2,
     infinite: false,
+    // A enlever en prod
     respectReducedMotion:false
 });
 
