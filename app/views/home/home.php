@@ -19,13 +19,126 @@
         </div>
     </div>
 
+    <section class="home-skills">
+        <h2>Ce que je maitrise :</h2>
+        <div class="skills-container">
+            <article class="category">
+                <h3 class="title">Web</h3>
+                <div class="icon-skill">
+                    <figure> <img src="/assets/tech/html.svg" alt="HTML icon">
+                        <figcaption>HTML</figcaption>
+                    </figure>
+                    <figure> <img src="/assets/tech/css.svg" alt="CSS icon">
+                        <figcaption>CSS</figcaption>
+                    </figure>
+                    <figure> <img src="/assets/tech/js.svg" alt="JavaScript icon">
+                        <figcaption>JavaScript</figcaption>
+                    </figure>
+                    <figure> <img src="/assets/tech/php.svg" alt="PHP icon">
+                        <figcaption>PHP</figcaption>
+                    </figure>
+                    <figure> <img src="/assets/tech/flask.svg" alt="Flask icon">
+                        <figcaption>Flask</figcaption>
+                    </figure>
+                    <figure> <img src="/assets/tech/bootstrap.svg" alt="Bootstrap icon">
+                        <figcaption>Bootstrap</figcaption>
+                    </figure>
+                </div>
+            </article>
+            <article class="category">
+                <h3 class="title">Langages</h3>
+                <div class="icon-skill">
+                    <figure> <img src="/assets/tech/py.svg" alt="Python icon">
+                        <figcaption>Python</figcaption>
+                    </figure>
+                    <figure> <img src="/assets/tech/c.svg" alt="C icon">
+                        <figcaption>C</figcaption>
+                    </figure>
+                    <figure> <img src="/assets/tech/java.svg" alt="Java icon">
+                        <figcaption>Java</figcaption>
+                    </figure>
+                </div>
+            </article>
+            <article class="category">
+                <h3 class="title">Outils</h3>
+                <div class="icon-skill">
+                    <figure> <img src="/assets/tech/vscode.svg" alt="VSCode icon">
+                        <figcaption>VSCode</figcaption>
+                    </figure>
+                    <figure> <img src="/assets/tech/eclipse.svg" alt="Eclipse icon">
+                        <figcaption>Eclipse</figcaption>
+                    </figure>
+                    <figure> <img src="/assets/tech/github.svg" alt="GitHub icon">
+                        <figcaption>GitHub</figcaption>
+                    </figure>
+                    <figure> <img src="/assets/tech/docker.svg" alt="Docker icon">
+                        <figcaption>Docker</figcaption>
+                    </figure>
+                    <figure> <img src="/assets/tech/figma.svg" alt="Figma icon">
+                        <figcaption>Figma</figcaption>
+                    </figure>
+                    <figure> <img src="/assets/tech/canva.svg" alt="canva icon">
+                        <figcaption>canva</figcaption>
+                    </figure>
+                </div>
+            </article>
+            <article class="category">
+                <h3 class="title">Systèmes</h3>
+                <div class="icon-skill">
+                    <figure> <img src="/assets/tech/linux.svg" alt="Linux icon">
+                        <figcaption>Linux</figcaption>
+                    </figure>
+                    <figure> <img src="/assets/tech/windows.svg" alt="Windows icon">
+                        <figcaption>Windows</figcaption>
+                    </figure>
+                    <figure> <img src="/assets/tech/fedora.svg" alt="Fedora icon">
+                        <figcaption>Fedora</figcaption>
+                    </figure>
+                    <figure> <img src="/assets/tech/vmwareworkstation.svg" alt="VMware icon">
+                        <figcaption>VMware</figcaption>
+                    </figure>
+                </div>
+            </article>
+            <article class="category">
+                <h3 class="title">Base de donnée</h3>
+                <div class="icon-skill">
+                    <figure> <img src="/assets/tech/sqlite.svg" alt="SQL icon">
+                        <figcaption>SQL</figcaption>
+                    </figure>
+                    <figure> <img src="/assets/tech/postgresql.svg" alt="PostgreSQL icon">
+                        <figcaption>PostgreSQL</figcaption>
+                    </figure>
+                </div>
+            </article>
+            <article class="category">
+                <h3 class="title">Autres</h3>
+                <div class="icon-skill">
+                    <figure> <img src="/assets/tech/blender.svg" alt="Blender icon">
+                        <figcaption>Blender</figcaption>
+                    </figure>
+                    <figure> <img src="/assets/tech/json.svg" alt="Json icon">
+                        <figcaption>Json</figcaption>
+                    </figure>
+                    <figure> <img src="/assets/tech/caddy.svg" alt="Caddy icon">
+                        <figcaption>Caddy</figcaption>
+                    </figure>
+                    <figure> <img src="/assets/tech/apache.svg" alt="Apache icon">
+                        <figcaption>Apache</figcaption>
+                    </figure>
+                </div>
+            </article>
+        </div>
+
+    </section>
+
     <section class="home-contact" id="contact">
         <h2>Contacts & liens</h2>
         <p class="contact-intro">Vous souhaitez me contacter ?</p>
 
         <ul class="contact-list">
             <li>
-                <a href="https://www.linkedin.com/in/titouan-moquet/" target="_blank" rel="noopener noreferrer" class="btn">
+                <a href="https://www.linkedin.com/in/titouan-moquet/" target="_blank" rel="noopener noreferrer"
+                    class="btn">
                     <svg xmlns="http://www.w3.org/2000/svg"
                         viewBox="0 0 640 640"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
                         <path

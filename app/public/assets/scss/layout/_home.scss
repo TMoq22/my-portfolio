@@ -56,7 +56,7 @@ $heroContentHeight: calc($bodyHeight - $heroSubHeight - 4rem);
     section {
         position: relative;
         //z-index: 2;
-        margin: 0;
+        //margin: 0;
     }
 
     &-hero {
@@ -82,7 +82,47 @@ $heroContentHeight: calc($bodyHeight - $heroSubHeight - 4rem);
 
             svg {
                 width: 30px;
-                fill :var(--bg-color);
+                fill: var(--bg-color);
+            }
+        }
+    }
+
+    &-skills {
+        padding: 0;
+        margin-top: 5rem;
+        margin-bottom: 5rem;
+
+        h2{
+            margin: clamp(1rem, 2vw, 1.5rem);
+        }
+
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            grid-template-rows: repeat(2, 1fr);
+        }
+
+        .category{
+            border: $borderMain;
+            padding: $space-md;
+            border-bottom: none;
+        }
+
+        .category:nth-child(5), .category:last-child{
+            border-bottom: $borderMain;
+        }
+
+        .icon-skill {
+            display: flex;
+            gap: $space-xs;
+        }
+
+        figure {
+            margin: 0;
+            text-align: center;
+
+            img {
+                filter: grayscale(100%)
             }
         }
     }
