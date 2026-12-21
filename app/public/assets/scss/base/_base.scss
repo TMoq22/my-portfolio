@@ -50,7 +50,7 @@ body {
 }
 
 main {
-    min-height: calc($bodyHeight - 200px);
+    min-height: $bodyHeight;
     margin: 0;
     padding: 0;
 
@@ -95,11 +95,10 @@ main {
 }
 
 .section,
-section {
+section{
     margin: $space-xl;
     background-color: var(--bg-color);
     padding: clamp(1rem, 2vw, 1.5rem);
-    border: $borderLarger;
 }
 
 

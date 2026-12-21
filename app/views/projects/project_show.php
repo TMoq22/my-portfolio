@@ -13,7 +13,7 @@
             </li>
         </ol>
     </nav>
-    <article class="project-detail">
+    <article class="project-card">
         <?php if ($project): ?>
             <span class="badge" style="background-color: <?php echo htmlspecialchars($project->typeColor); ?>">
                     <?php echo htmlspecialchars($project->type); ?>
@@ -22,7 +22,7 @@
             <h1><?php echo htmlspecialchars($project->title); ?></h1>
 
             <div class="project-description">
-                    <?php $project->getDescriptionHtml(); ?>
+                    <?php echo $project->getDescriptionHtml(); ?>
             </div>
 
             <div class="project-links">
@@ -33,7 +33,7 @@
                     <?php endforeach; ?>
             </div>
         <?php else: ?>
-            <p>Le projet n'est pas disponible</p>
+            <p>Le projet n'est pas disponible ou n'existe pas</p>
         <?php endif; ?>
     </article>
 </main>

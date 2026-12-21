@@ -1,0 +1,14 @@
+// layout/_projects.scss
+
+@use '../abstracts/_variables' as *;
+
+.projects-container{
+    display: flex;
+    flex-direction: column;
+    gap: $space-md;
+}
+
+.project-card{
+    padding: $space-md;
+    border: $borderMain;
+}
