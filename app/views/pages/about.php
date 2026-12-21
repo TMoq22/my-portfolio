@@ -65,34 +65,7 @@
         </div>
     </section>
 
-    <section class="inspirations">
-        <h2>Inspirations</h2>
-        <p>Mon ancien portfolio était correct, mais il ressemblait trop à beaucoup d'autres sites et n'était pas
-            très bien conçu.</p>
-        <p>J'ai découvert <a href="https://neocities.org/" target="_blank" rel="noopener noreferrer">Neocities</a>
-            grâce à <a href="https://www.instagram.com/pousse_chat" target="_blank"
-                rel="noopener noreferrer">@pousse_chat</a>. C'est un lieu où l'on trouve toutes sortes de sites
-            totalement farfelus, mais surtout des sites où les créateurs expriment librement leur créativité. J'ai
-            donc décidé de m'en inspirer pour la nouvelle version de mon site.</p>
-
-        <p>Voici les sites qui m'ont inspiré et ou motivé pour faire ce nouveau portfolio :</p>
-
-        <div class="stamps-container">
-            <a class="stamp" href="https://pousse.neocities.org/" target="_blank" rel="noopener noreferrer">
-                <img src="/assets/images/stamp-pousse.gif" alt="Stamp Pousse">
-            </a>
-
-            <a class="stamp" href="https://ransei.neocities.org/" target="_blank" rel="noopener noreferrer">
-                <img src="/assets/images/stamp-ransei.gif" alt="Stamp Ransei">
-            </a>
-
-            <a class="stamp" href="https://irisnet.online/" target="_blank" rel="noopener noreferrer">
-                <img src="/assets/images/stamp-irisnet.png" alt="Stamp Irisnet">
-            </a>
-        </div>
-    </section>
-
-    <section id="homelab" class="homelab">
+    <section class="about-homelab" id="homelab">
         <h2>Mon Homelab</h2>
 
         <p>Depuis longtemps, je souhaitais concevoir mon propre <strong>homelab</strong>, avec pour objectif
@@ -148,7 +121,7 @@
         </ul>
     </section>
 
-    <section class="credits">
+    <section class="about-credits">
         <h2>Crédits</h2>
         <p>Les différentes choses que j'ai utilisés pour la création de ce site :</p>
         <ul>
@@ -157,15 +130,12 @@
                     rel="noopener noreferrer">Skill-icons (LelouchFR)</a></li>
             <li>Bouton de dark mode : <a href="https://laconsole.dev/blog/comment-creer-dark-mode-css-js"
                     target="_blank" rel="noopener noreferrer">laconsole.dev</a></li>
-            <li>Liens vers les sites ou j'ai trouvé les images de fond : <a
-                    href="https://codepen.io/sadness97/full/dPoEqNN" target="_blank" rel="noopener noreferrer">Tiled
-                    Backgrounds</a>, <a href="irisnet.online" target="_blank"
-                    rel="noopener noreferrer">irisnet.online</a></li>
-            <li>Base de la bar de navigation : <a
-                    href="https://blog.mikecodeur.com/post/creer-une-barre-de-navigation-avec-html-et-css-simple-et-elegante"
-                    target="_blank" rel="noopener noreferrer">mikecodeur.com</a></li>
             <li>Images des jeux : <a href="https://www.igdb.com" target="_blank" rel="noopener noreferrer">igdb.com</a>
             </li>
+
+            <li>Font awesome</li>
+            <li>Lucide.dev</li>
+            <li>Lenis JS</li>
         </ul>
     </section>
 

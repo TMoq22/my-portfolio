@@ -60,7 +60,7 @@ main {
 
 .breadcrumb {
     display: block;
-    margin: 20px 30px;
+    margin: $space-md $space-xl $space-lg;
 
     ol {
         list-style: none;
@@ -73,12 +73,12 @@ main {
     li+li::before {
         content: "/";
         margin: 0 0.5rem;
-        color: #666;
+        color: var(--muted-color);
     }
 
     a {
         text-decoration: underline;
-        color: var(--fg-col2);
+        color: var(--muted-color);
         font-weight: normal;
     }
 
@@ -96,7 +96,6 @@ main {
 
 .section,
 section{
-    margin: $space-xl;
     background-color: var(--bg-color);
     padding: clamp(1rem, 2vw, 1.5rem);
 }

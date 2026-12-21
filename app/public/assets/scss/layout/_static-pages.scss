@@ -1,0 +1,36 @@
+// layout/_home.scss
+@use '../abstracts/_variables' as *;
+@use '../abstracts/_mixins' as *;
+
+.about {
+
+    @include static-page() {
+
+
+        .homelab-card img {
+            width: 90%;
+            max-width: 800px;
+            max-height: 450px;
+            object-fit: cover;
+        }
+
+        .formation-card {
+            display: flex;
+            flex-direction: column;
+            padding: $space-sm;
+            border: $borderMain;
+        }
+
+        .formation-container {
+            display: flex;
+            margin-top: $space-md;
+            flex-direction: column;
+            gap: $space-md;
+        }
+    }
+}
+
+.legal {
+
+    @include static-page() {}
+}
