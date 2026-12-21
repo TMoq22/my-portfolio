@@ -130,3 +130,24 @@ h3 {
 h4 {
     margin-block-start: 0;
 }
+
+.loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #000;
+    z-index: 9999;
+}
+
+@keyframes wipeUp {
+    100% {
+    transform: translateY(-100%);
+}
+}
+
+.loader.hide {
+    animation: wipeUp 0.3s ease forwards;
+}
+

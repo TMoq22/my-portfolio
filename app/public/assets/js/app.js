@@ -12,21 +12,20 @@ if (hamburger && navBar) {
     });
 }
 
-
 // Initialize Lenis
 
 const lenis = new Lenis({
     duration: 1.2,
-    easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)), 
+    easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
     direction: 'vertical',
     gestureDirection: 'vertical',
-    smooth: true, 
-    mouseMultiplier: 1, 
-    smoothTouch: false, 
+    smooth: true,
+    mouseMultiplier: 1,
+    smoothTouch: false,
     touchMultiplier: 2,
     infinite: false,
     // A enlever en prod
-    respectReducedMotion:false
+    respectReducedMotion: false
 });
 
 function raf(time) {
@@ -36,6 +35,13 @@ function raf(time) {
 
 requestAnimationFrame(raf);
 
-// lenis.on('scroll', (e) => {
-//     console.log(e);
-//});
+// Loader
+// window.addEventListener('load', function () {
+//     const loader = document.getElementById('loader');
+//     setTimeout(function () {
+//         loader.classList.add('hide');
+//         setTimeout(function () {
+//             loader.style.display = 'none';
+//         }, 300);
+//     }, 300);
+// });

@@ -1,3 +1,89 @@
 // layout/_home.scss
 
+@use '../abstracts/_variables' as *;
 @use '../abstracts/_mixins' as *;
+
+$heroSubHeight: $space-xl;
+$heroContentHeight: calc($bodyHeight - $heroSubHeight - 4rem);
+
+
+
+.hero {
+    @include dot-background();
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: $bodyHeight;
+
+    //position: fixed;
+    //z-index: 0;
+    //top: $navHeight;
+    //left: 0;
+    //width: 100%;
+
+    &-content {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        height: $heroContentHeight ;
+        padding: calc($space-xl - 0.5rem) $space-xl;
+    }
+
+    &-sub {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: $heroSubHeight;
+        padding: $space-xs $space-md;
+
+        background-color: var(--bg-color);
+        border: $borderMain;
+        color: var(--muted-color);
+
+        p {
+            margin: 0;
+        }
+    }
+
+    &-title {
+        font-size: 3rem;
+        margin-left: -0.5rem;
+    }
+}
+
+.home {
+    section {
+        position: relative;
+        //z-index: 2;
+        margin: 0;
+    }
+
+    &-hero {
+        height: $bodyHeight;
+
+    }
+
+    &-contact {
+
+        .contact-list {
+            display: flex;
+            gap: $space-xs;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+
+            svg {
+                width: 30px;
+                fill :var(--bg-color);
+            }
+        }
+    }
+}
