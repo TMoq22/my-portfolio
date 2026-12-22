@@ -9,7 +9,7 @@
             </li>
             <li>
                 <a href="<?php echo htmlspecialchars($_SERVER['REQUEST_URI']); ?>" aria-current="page"
-                    class="link">Projets</a>
+                    class="link"><?php echo htmlspecialchars($project->title);?></a>
             </li>
         </ol>
     </nav>
