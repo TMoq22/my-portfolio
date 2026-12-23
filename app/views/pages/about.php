@@ -9,7 +9,9 @@
             </li>
         </ol>
     </nav>
-    <h1>À propos</h1>
+    <div class="page-title">
+        <h1>À propos</h1>
+    </div>
 
     <section class="about-content">
         <h2>À propos de moi</h2>

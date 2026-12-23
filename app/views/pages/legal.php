@@ -10,7 +10,10 @@
             </li>
         </ol>
     </nav>
-    <h1>Mentions Legales</h1>
+    <div class="page-title">
+        <h1>Mentions Legales</h1>
+    </div>
+
     <section>
         <h2>Éditeur du site</h2>
         <p>
