@@ -35,6 +35,63 @@ function raf(time) {
 
 requestAnimationFrame(raf);
 
+// A REFAIRE
+
+// Project image galleries
+document.querySelectorAll("[data-project-gallery]").forEach((gallery) => {
+    const mainImage = gallery.querySelector("[data-gallery-image]");
+    const thumbnails = Array.from(gallery.querySelectorAll("[data-gallery-select]"));
+    const status = gallery.querySelector("[data-gallery-status]");
+    const previousButton = gallery.querySelector("[data-gallery-prev]");
+    const nextButton = gallery.querySelector("[data-gallery-next]");
+
+    if (!mainImage || thumbnails.length < 2 || !status || !previousButton || !nextButton) {
+        return;
+    }
+
+    let currentIndex = 0;
+
+    function selectImage(index) {
+        currentIndex = (index + thumbnails.length) % thumbnails.length;
+        const selectedThumbnail = thumbnails[currentIndex];
+
+        mainImage.src = selectedThumbnail.dataset.gallerySrc;
+        mainImage.alt = selectedThumbnail.dataset.galleryAlt;
+        status.textContent = `Image ${currentIndex + 1} sur ${thumbnails.length}`;
+
+        thumbnails.forEach((thumbnail, thumbnailIndex) => {
+            thumbnail.setAttribute("aria-pressed", String(thumbnailIndex === currentIndex));
+        });
+    }
+
+    previousButton.addEventListener("click", () => selectImage(currentIndex - 1));
+    nextButton.addEventListener("click", () => selectImage(currentIndex + 1));
+
+    thumbnails.forEach((thumbnail, index) => {
+        thumbnail.addEventListener("click", () => selectImage(index));
+    });
+
+    gallery.addEventListener("keydown", (event) => {
+        if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) {
+            return;
+        }
+
+        if (event.key === "ArrowLeft") {
+            event.preventDefault();
+            selectImage(currentIndex - 1);
+        } else if (event.key === "ArrowRight") {
+            event.preventDefault();
+            selectImage(currentIndex + 1);
+        } else if (event.key === "Home") {
+            event.preventDefault();
+            selectImage(0);
+        } else if (event.key === "End") {
+            event.preventDefault();
+            selectImage(thumbnails.length - 1);
+        }
+    });
+});
+
 // Loader
 // window.addEventListener('load', function () {
 //     const loader = document.getElementById('loader');
