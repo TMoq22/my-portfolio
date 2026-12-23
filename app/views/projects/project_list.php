@@ -21,7 +21,7 @@
                 <article class="project-card">
                     <?php if ($project): ?>
                         <div class="project-image">
-                            <img src="/assets/projects-images/<?php echo htmlspecialchars($project->coverImage); ?>" alt="">
+                            <img src="/assets/projects-images/<?php echo htmlspecialchars($project->coverImage); ?>" alt="Image de couverture du projet : <?php echo htmlspecialchars($project->title);?>">
 
                         </div>
 
@@ -54,6 +54,7 @@
                                 </a>
                             </div>
                         </div>
+                        <?php print_r($project);?>
                     <?php endif; ?>
                 </article>
             <?php endforeach; ?>
