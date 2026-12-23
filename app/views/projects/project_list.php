@@ -54,7 +54,6 @@
                                 </a>
                             </div>
                         </div>
-                        <?php print_r($project);?>
                     <?php endif; ?>
                 </article>
             <?php endforeach; ?>
