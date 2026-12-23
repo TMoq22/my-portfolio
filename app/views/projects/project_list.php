@@ -12,27 +12,47 @@
     </nav>
     <?php if ($projects): ?>
         <section class="projects-container">
+            <div class="page-title">
+                <h1>Mes projets :</h1>
+                <p>Vous trouverez ici la plupart de mes projets univertaire et personnel.</p>
+            </div>
+
             <?php foreach ($projects as $project): ?>
                 <article class="project-card">
                     <?php if ($project): ?>
-                        <span class="badge" style="background-color: <?php echo htmlspecialchars($project->typeColor); ?>">
-                            <?php echo htmlspecialchars($project->type); ?>
-                        </span>
+                        <div class="project-image">
+                            <img src="/assets/projects-images/<?php echo htmlspecialchars($project->coverImage); ?>" alt="">
 
-                        <h1>
-                            <?php echo htmlspecialchars($project->title); ?>
-                        </h1>
-
-                        <div class="project-description">
-                            <?php echo $project->getDescriptionHtml(); ?>
                         </div>
 
-                        <div class="project-links">
-                            <?php foreach ($project->getMainLinks() as $link): ?>
-                                <a href="<?php echo htmlspecialchars($link['url']) ?>" <?php !empty($link['open_blank']) ? 'target="_blank" rel="noopener noreferrer"' : '' ?>>
-                                    <?php echo htmlspecialchars($link['label']); ?>
+                        <div class="project-content">
+                            <div class="project-top">
+                                <div class="project-head">
+                                    <h2 class="title">
+                                        <?php echo htmlspecialchars($project->title); ?>
+                                    </h2>
+                                    <span class="badge">
+                                        <?php echo htmlspecialchars($project->type); ?>
+                                        &#8226;
+                                        <?php echo htmlspecialchars($project->projectDate); ?>
+                                    </span>
+                                </div>
+
+                                <div class="project-summary">
+                                    <?php echo $project->summary; ?>
+                                </div>
+                            </div>
+
+                            <div class="project-links">
+                                <a href="/projets/<?php echo htmlspecialchars($project->slug); ?>" class="btn"><span>Voir</span><svg
+                                        xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                        class="lucide lucide-arrow-up-right preview-icon">
+                                        <path d="M7 7h10v10" />
+                                        <path d="M7 17 17 7" />
+                                    </svg>
                                 </a>
-                            <?php endforeach; ?>
+                            </div>
                         </div>
                     <?php endif; ?>
                 </article>

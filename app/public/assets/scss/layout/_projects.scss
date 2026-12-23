@@ -1,14 +1,78 @@
 // layout/_projects.scss
 
 @use '../abstracts/_variables' as *;
+@use '../abstracts/_mixins' as *;
 
-.projects-container{
-    display: flex;
-    flex-direction: column;
-    gap: $space-md;
-}
+$paddingProjectCard: $space-md * 2;
+$imageCardSize: 30rem;
 
-.project-card{
-    padding: $space-md;
-    border: $borderMain;
+.projects-list {
+    @include static-page() {
+        .breadcrumb {
+            margin: 1.5rem 4rem;
+        }
+
+        .projects-container {
+            padding: clamp(1rem, 2vw, 1.5rem) 0 0;
+            margin: 0 0 $space-xl;
+        }
+
+        .project-card {
+            display: flex;
+            gap: $space-md;
+            padding: $space-lg;
+            border: $borderMain;
+            border-bottom: none;
+
+            &:last-child {
+                border-bottom: $borderMain;
+            }
+        }
+
+        .project-top {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .project-head {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .project-image img {
+            width: $imageCardSize;
+            height: calc($imageCardSize - 10rem);
+            object-fit: cover;
+            filter: grayscale(100%);
+            transition: var(--transition-ease);
+            border: $borderLarger;
+
+        }
+
+        .project-card:hover img {
+            filter: grayscale(0%);
+        }
+
+        .project-content {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            $contentSize:calc(100dvw - $paddingProjectCard - $imageCardSize - $space-md - 4px);
+            width: $contentSize;
+        }
+
+        .project-links {
+            display: flex;
+            gap: $space-xs;
+            justify-content: flex-end;
+        }
+
+        .project-summary {
+            color: var(--muted-color);
+        }
+
+        .btn {
+            gap: 0.5rem;
+        }
+    }
 }
