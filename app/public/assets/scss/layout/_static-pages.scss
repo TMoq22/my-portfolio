@@ -10,6 +10,16 @@
             padding: clamp(1rem, 2vw, 1.5rem);
         }
 
+        @include respond-to('tablet') {
+            section {
+                margin: $space-md;
+            }
+
+            .page-title {
+                margin-left: $space-md;
+            }
+        }
+
         .homelab-card img {
             width: 90%;
             max-width: 800px;
@@ -38,6 +48,16 @@
     @include static-page() {
         section {
             padding: clamp(1rem, 2vw, 1.5rem);
+        }
+
+        @include respond-to('tablet') {
+            section {
+                margin: $space-md;
+            }
+
+            .page-title {
+                margin-left: $space-md;
+            }
         }
     }
 }
