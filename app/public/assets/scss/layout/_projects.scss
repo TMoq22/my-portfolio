@@ -12,6 +12,12 @@ $imageCardSize: 30rem;
             margin: 1.5rem 4rem;
         }
 
+        .page-title {
+            @include respond-to('tablet') {
+                margin-left: calc($space-md + 5px);
+            }
+        }
+
         .projects-container {
             padding: clamp(1rem, 2vw, 1.5rem) 0 0;
             margin: 0 0 $space-xl;
@@ -23,9 +29,15 @@ $imageCardSize: 30rem;
             padding: $space-lg;
             border: $borderMain;
             border-bottom: none;
+            position: relative;
 
             &:last-child {
                 border-bottom: $borderMain;
+            }
+
+            @include respond-to('tablet') {
+                padding: $space-md;
+                flex-wrap: wrap;
             }
         }
 
@@ -37,6 +49,7 @@ $imageCardSize: 30rem;
         .project-head {
             display: flex;
             justify-content: space-between;
+            gap: $space-md;
         }
 
         .project-image img {
@@ -47,6 +60,14 @@ $imageCardSize: 30rem;
             transition: var(--transition-ease);
             border: $borderLarger;
 
+            @include respond-to('tablet') {
+                width: calc($imageCardSize) - 5rem;
+                height: calc($imageCardSize - 10rem - 5rem);
+            }
+
+            @include respond-to('mobile') {
+                width: calc(100dvw - 2 * $space-md - 10px);
+            }
         }
 
         .project-card:hover img {
@@ -59,6 +80,10 @@ $imageCardSize: 30rem;
             justify-content: space-between;
             $contentSize: calc(100dvw - $paddingProjectCard - $imageCardSize - $space-md - 4px);
             width: $contentSize;
+
+            @include respond-to('tablet') {
+                width: 100%;
+            }
         }
 
         .project-links {
@@ -69,6 +94,10 @@ $imageCardSize: 30rem;
 
         .project-summary {
             color: var(--muted-color);
+
+            @include respond-to('mobile') {
+                margin-bottom: $space-md;
+            }
         }
 
         .btn {
