@@ -246,6 +246,7 @@ $imageCardSize: 30rem;
 
         .project-gallery__thumbnails {
             display: flex;
+            justify-content: center;
             gap: $space-xs;
             overflow-x: auto;
             padding: 0.25rem 0 0.75rem;

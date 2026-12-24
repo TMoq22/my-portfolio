@@ -32,6 +32,7 @@ $heroContentHeight: calc($bodyHeight - $heroSubHeight - 4rem);
 
     &-sub {
         display: flex;
+        flex-wrap: wrap;
         justify-content: space-between;
         align-items: center;
         height: $heroSubHeight;
@@ -53,8 +54,13 @@ $heroContentHeight: calc($bodyHeight - $heroSubHeight - 4rem);
 }
 
 .home {
+    @include dot-background();
+
+    padding-bottom: 5rem;
+
     section {
         position: relative;
+        border-top: $borderMain;
         //z-index: 2;
         //margin: 0;
     }
@@ -65,18 +71,29 @@ $heroContentHeight: calc($bodyHeight - $heroSubHeight - 4rem);
     }
 
     &-contact {
+        padding: 0;
+        border-bottom: $borderMain;
+
+        h2 {
+            margin: clamp(1rem, 2vw, 1.5rem);
+        }
+
+        p {
+            border-top: $borderMain;
+            padding: clamp(1rem, 2vw, 1.5rem) clamp(1rem, 2vw, 1.5rem) 0;
+
+        }
 
         .contact-list {
             display: flex;
+            flex-wrap: wrap;
             gap: $space-xs;
             list-style: none;
             margin: 0;
-            padding: 0;
+            padding: clamp(1rem, 2vw, 1.5rem);
         }
 
         .btn {
-            display: inline-flex;
-            align-items: center;
             gap: 10px;
             text-decoration: none;
 
@@ -85,6 +102,7 @@ $heroContentHeight: calc($bodyHeight - $heroSubHeight - 4rem);
                 fill: var(--bg-color);
             }
         }
+
     }
 
     &-skills {
@@ -92,7 +110,7 @@ $heroContentHeight: calc($bodyHeight - $heroSubHeight - 4rem);
         margin-top: 5rem;
         margin-bottom: 5rem;
 
-        h2{
+        h2 {
             margin: clamp(1rem, 2vw, 1.5rem);
         }
 
@@ -102,33 +120,58 @@ $heroContentHeight: calc($bodyHeight - $heroSubHeight - 4rem);
             grid-template-rows: repeat(2, 1fr);
         }
 
-        .category{
+        .category {
             border: $borderMain;
             padding: $space-md;
             border-bottom: none;
             color: var(--muted-color);
 
-            .title{
+            .title {
                 margin: 0 0 1rem;
             }
         }
 
-        .category:nth-child(5), .category:last-child{
+        .category:nth-child(5),
+        .category:last-child {
             border-bottom: $borderMain;
         }
 
         .icon-skill {
             display: flex;
+            flex-wrap: wrap;
             gap: $space-xs;
         }
 
         figure {
             margin: 0;
-            text-align: center;
+            // text-align: center;
+
+            // img {
+            // filter: grayscale(100%)
+            // }
+
+            display: inline-flex;
+            align-items: center;
+            gap: $space-xs;
+            padding: 0.5rem 0.75rem;
+            border: $borderMain;
 
             img {
-                filter: grayscale(100%)
+                width: 1.5rem;
+                height: 1.5rem;
+                object-fit: contain;
             }
+        }
+    }
+
+    @include respond-to('mobile') {
+        .skills-container {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .category:nth-child(5) {
+            border-bottom: none;
         }
     }
 }
