@@ -35,7 +35,12 @@ $currentYear = date('Y');
 
     <div class="footer-meta">
         <div class="footer-credits">
-            <span>&copy; <?php $currentYear ?> Titouan Moquet &middot; Tous droits réservés sur le contenu &middot; Le code est <a href="https://github.com/TMoq22/my-portfolio" target="_blank" rel="noopener noreferrer" class="link version">open source</a></span>
+            <p>
+                <span>&copy; <?php $currentYear ?> Titouan Moquet &middot; Tous droits réservés sur le contenu
+                    &middot; Le code est</span>
+                <a href="https://github.com/TMoq22/my-portfolio" target="_blank" rel="noopener noreferrer"
+                    class="link version">open source</a>
+            </p>
         </div>
 
         <nav class="footer-nav" aria-label="Navigation de pied de page">
